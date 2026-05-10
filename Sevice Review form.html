@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Review Form</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body{
+            justify-items: center;
+        }
+        .form{
+            font-style: italic;
+            font-size: 28px;
+            color: rgb(248, 248, 192);
+            text-align: center;
+            padding: 15px;
+        }
+        .head{
+            background-color: rgb(13, 113, 121);
+            width: 600px;
+            padding: 30px;
+            height:1250px;
+        }
+        form{
+            width:550px ;
+            background-color:white ;
+            border-radius: 15px;
+            padding: 22px;
+        }
+        form div{
+            padding-top: 15px;
+        }
+        .sub{
+            font-size: 18px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .left{
+            width: 250px;
+            height: 30px;
+            border-radius: 5px;
+        }
+        .bi-star{
+            color: orange;
+        }
+        button{
+            background-color: orange;
+            color: whitesmoke;
+            border-radius: 10px;
+            padding:9px;
+        }
+        textarea{
+            font-size: 12px;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 5px;
+        }
+        select{
+            width:200px ;
+            height: 30px;
+            border-radius:4px ;
+        }
+        .right{
+            display: flex;
+            flex-direction: column;
+        }
+        .right label{
+            color: rgb(165, 162, 162);
+            padding-top: 2px;
+        }
+    </style>
+</head>
+<body>
+   <div class="head">
+     <div class="form">Service Review Form</div>
+    <form>
+        <div>
+            <label class="sub">Name</label>
+            <div>
+                <input class="left" type="text" name="first" placeholder="First Name">
+                <input class="left" type="text" name="last" placeholder="Last Name"> 
+            </div>
+            
+        </div>
+        <div>
+            <label class="sub">Email Address</label>
+            <div>
+                <input class="left" type="email" name="mail">
+            </div>
+        </div>
+         <div>
+            <label class="sub">Phone Number</label>
+            <div>
+                <input class="left" type="number" name="number">
+            </div>
+        </div>
+        <div>
+            <label class="sub">Date Of Service</label>
+            <div class="right">
+                <input class="left" type="datetime-local" name="Dos">
+                <label>dd--mm--yy</label>
+            </div>
+        </div>
+        <div>
+            <label class="sub">Service Name</label>
+            <div>
+                <input class="left" type="service" name="service">
+            </div>
+        </div>
+         <div>
+            <label class="sub">Service Provider</label>
+            <div>
+                <input class="left" type="service" name="service">
+            </div>
+        </div>
+         <div>
+            <label class="sub">Quality of Service</label>
+            <div>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+            </div>   
+            </div>
+            <div>
+            <label class="sub">Timeliness</label>
+            <div>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+            </div>   
+            </div>
+             <div>
+            <label class="sub">Overall Satisifaction</label>
+            <div>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+                <span class="bi bi-star"></span>
+            </div>   
+            </div>
+            <div>
+                <label class="sub">Would you recommended our service to others?</label>
+                <div>
+                    <select>
+                        <option></option>
+                        <option>yes</option>
+                        <option>No</option>
+                        <option>Maybe</option>
+                    </select>
+                </div>
+            </div>
+            <div>
+                <label class="sub">Suggestions for improvement</label>
+                <div>
+                    <textarea rows="5" cols="30"></textarea>
+                </div>
+            </div>
+            <div>
+                <label class="sub">Terms and Conditions</label>
+                <div>
+                    <textarea rows="4" cols="50">By submitting this form, you agree that your feedback may be used for improvement purposes, and you give permission to publish your review anonymously for promotional and marketing materials.</textarea>
+                </div>
+            </div>
+            <div>
+                <input type="checkbox" name="check">
+                <label for="check">I accept the Terms and Conditions.</label>
+            </div>
+            <div>
+                <button>submit</button>
+            </div>
+    </form>
+</div>
+</body>
+</html>
